@@ -1,0 +1,71 @@
+:root {
+  --bs-body-font-family: 'Roboto', sans-serif;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background-color: white;
+  color: #000000;
+  transition: background-color 0.3s, color 0.3s;
+  padding-bottom: 70px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+body.dark-mode {
+  background-color: #19262f;
+  color: #f0f0f0;
+}
+
+h1, h2, h3, p {
+  color: #000000;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p {
+  color: #f0f0f0;
+}
+
+body.dark-mode .btn {
+  background-color: #3a4a56;
+  color: #f0f0f0;
+  border: none;
+}
+
+.container {
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+main {
+  flex: 1;
+}
+
+.navbar {
+  background-color: #2596be;
+}
+
+.carousel-item {
+  position: relative;
+}
+
+.carousel-item img {
+  transition: transform 0.4s ease;
+}
+
+.carousel-item:hover img {
+  transform: scale(1.1);
+}
